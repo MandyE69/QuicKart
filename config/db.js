@@ -17,7 +17,7 @@ async function connectDB() {
             bufferCommands: false
         }
 
-        cached.promise = mongoose.connect(`${process.env.MONGODB_URL}/quickcart`, opts).then(mongoose =>{
+        cached.promise = mongoose.connect(`${process.env.MONGODB_URI}/quickart`, opts).then(mongoose =>{
             return mongoose
         })
     }
