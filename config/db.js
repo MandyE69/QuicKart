@@ -1,5 +1,4 @@
 import mongoose from "mongoose";
-import { cache } from "react";
 
 let cached = global.mongoose
 
@@ -18,7 +17,7 @@ async function connectDB() {
             bufferCommands: false
         }
 
-        cached.promise = mongoose.connect(`${process.env.MONGOOSE_URL}/quickart`, opts).then(mongoose= ()=>{
+        cached.promise = mongoose.connect(`${process.env.MONGODB_URL}/quickcart`, opts).then(mongoose =>{
             return mongoose
         })
     }
