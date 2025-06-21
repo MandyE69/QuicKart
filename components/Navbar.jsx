@@ -19,7 +19,7 @@ const Navbar = () => {
         src={assets.logo}
         alt="logo"
       /> */}
-      <h1 className="font-bold text-3xl"><span className="text-orange-600">Q</span>uicKart</h1>
+      <h1  onClick={()=>router.push('/')} className='w-28 lg:w-32 cursor-pointer font-bold text-3xl'><span className="text-orange-600">Q</span>uicKart</h1>
       <div className="flex items-center gap-4 lg:gap-8 max-md:hidden">
         <Link href="/" className="hover:text-gray-900 transition">
           Home
